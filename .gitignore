@@ -7,5 +7,9 @@ coverage/
 .env*
 !.env.example
 
-data/smartattend.json
-data/smartattend.backup.json
+# Private database and backups
+data/
+backups/
+
+# Temporary code search results
+search-results.txt

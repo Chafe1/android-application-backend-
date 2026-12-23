@@ -1,0 +1,6 @@
+{
+  "name": "SmartAttend Backend",
+  "description": "Smart Attendance Management Platform REST API backend with multi-institution tenant isolation, RBAC, dynamic rotating QR check-ins, manual corrections, audit logging, analytics, reports, OpenAPI 3.1 spec, and PostgreSQL schema export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
